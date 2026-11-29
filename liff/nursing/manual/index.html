@@ -394,6 +394,9 @@
       .flow-overview { margin: 18px auto; }
       .hero h2 { font-size: 1.75rem; }
     }
+    .img-wrap img { width: 100%; max-width: 390px; height: auto; margin: 0 auto; display: block; border-radius: 10px; }
+    .tip { display: block !important; }
+  .img-wrap::after { top: 8px; bottom: auto; }
   </style>
 </head>
 <body>
@@ -413,7 +416,7 @@
   </a>
   <a href="liff.html">
     <span class="sw-icon">🎙️</span>
-    LIFF録音で送る
+    録音ファイルで送る
   </a>
 </nav>
 
@@ -459,17 +462,10 @@
       <div class="step-title"><div class="icon">📱</div><h2>LINEのトーク画面を開く</h2></div>
     </div>
 
-    <div class="img-wrap no-img" onclick="openLightbox(this)">
-      <div class="img-placeholder">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-          <rect x="3" y="3" width="18" height="18" rx="3"/>
-          <path d="M9 9h6M9 12h4"/>
-        </svg>
-        <p>LINE公式アカウントの<br>トーク画面のスクリーンショット</p>
-        <!-- 画像挿入時: <img src="img/step1.png" alt="LINEトーク画面"> -->
-      </div>
+    <div class="img-wrap" onclick="openLightbox(this)">
+      <img src="img/step1.png" alt="トーク画面とメニュー">
     </div>
-    <p class="img-caption">▲ ここに画像を挿入してください</p>
+    <p class="img-caption">▲ 画面イメージ</p>
 
     <div class="step-body">
       <ul class="step-actions">
@@ -479,7 +475,7 @@
         </li>
         <li>
           <span class="a-num">2</span>
-          <span class="a-text">トーク一覧から <strong>「はなまる看護」</strong>（LINE公式アカウント）を選んで開きます</span>
+          <span class="a-text">トーク一覧から <strong>「看護記録自動作成チャットbot（AID）」</strong>を選んで開きます</span>
         </li>
         <li>
           <span class="a-num">3</span>
@@ -487,7 +483,7 @@
         </li>
       </ul>
       <div class="tip">
-        💡 トーク一覧が見つからない場合は、画面上部の検索で「はなまる」と入力してください。
+        💡 トーク一覧が見つからない場合は、画面上部の検索で「看護記録」と入力してください。
       </div>
     </div>
   </section>
@@ -499,17 +495,10 @@
       <div class="step-title"><div class="icon">🎤</div><h2>音声メッセージを送る</h2></div>
     </div>
 
-    <div class="img-wrap no-img" onclick="openLightbox(this)">
-      <div class="img-placeholder">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-          <path d="M12 2a3 3 0 013 3v6a3 3 0 01-6 0V5a3 3 0 013-3z"/>
-          <path d="M5 10a7 7 0 0014 0M12 19v3M8 22h8"/>
-        </svg>
-        <p>音声メッセージ送信の<br>スクリーンショット</p>
-        <!-- 画像挿入時: <img src="img/step2.png" alt="音声メッセージ送信"> -->
-      </div>
+    <div class="img-wrap" onclick="openLightbox(this)">
+      <img src="img/step2.png" alt="音声メッセージの送信">
     </div>
-    <p class="img-caption">▲ ここに画像を挿入してください</p>
+    <p class="img-caption">▲ 画面イメージ</p>
 
     <div class="step-body">
       <ul class="step-actions">
@@ -539,27 +528,20 @@
       <div class="step-title"><div class="icon">⏳</div><h2>SOAPノートが届くのを待つ</h2></div>
     </div>
 
-    <div class="img-wrap no-img" onclick="openLightbox(this)">
-      <div class="img-placeholder">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-          <circle cx="12" cy="12" r="9"/>
-          <path d="M12 6v6l4 2"/>
-        </svg>
-        <p>処理中・待機画面の<br>スクリーンショット</p>
-        <!-- 画像挿入時: <img src="img/step3.png" alt="処理待機画面"> -->
-      </div>
+    <div class="img-wrap" onclick="openLightbox(this)">
+      <img src="img/step3.png" alt="受付のメッセージ">
     </div>
-    <p class="img-caption">▲ ここに画像を挿入してください</p>
+    <p class="img-caption">▲ 画面イメージ</p>
 
     <div class="step-body">
       <ul class="step-actions">
         <li>
           <span class="a-num">1</span>
-          <span class="a-text">送信直後に <strong>「受け付けました。少々お待ちください」</strong> などの自動メッセージが届きます<span class="img-ref">📷 上の画像</span></span>
+          <span class="a-text">送信直後に <strong>「音声ファイルを受け付けました」</strong> という自動メッセージが届きます<span class="img-ref">📷 上の画像</span></span>
         </li>
         <li>
           <span class="a-num">2</span>
-          <span class="a-text">AIが音声を解析しています。<strong>1〜3分程度</strong>かかります。そのまま待ちましょう</span>
+          <span class="a-text">AIが音声を解析しています。<strong>2〜5分ほど</strong>かかります。そのまま待ちましょう</span>
         </li>
         <li>
           <span class="a-num">3</span>
@@ -579,17 +561,10 @@
       <div class="step-title"><div class="icon">✅</div><h2>内容を確認・修正する</h2></div>
     </div>
 
-    <div class="img-wrap no-img" onclick="openLightbox(this)">
-      <div class="img-placeholder">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-          <path d="M9 11l3 3L22 4"/>
-          <path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/>
-        </svg>
-        <p>LINEに届いたSOAPノートの<br>スクリーンショット</p>
-        <!-- 画像挿入時: <img src="img/step4.png" alt="SOAPノート確認"> -->
-      </div>
+    <div class="img-wrap" onclick="openLightbox(this)">
+      <img src="img/step4.png" alt="届いたSOAPノート">
     </div>
-    <p class="img-caption">▲ ここに画像を挿入してください</p>
+    <p class="img-caption">▲ 画面イメージ</p>
 
     <div class="step-body">
       <ul class="step-actions">
@@ -641,7 +616,7 @@
       <li>
         <span class="wb">🔁</span>
         <span><strong>返信が来る前に何度も送らないでください。</strong><br>
-        処理が終わるまで1〜3分かかります。同じ記録を二重送信しないようにしましょう。</span>
+        処理が終わるまで2〜5分かかります。同じ記録を二重送信しないようにしましょう。</span>
       </li>
       <li>
         <span class="wb">📶</span>
@@ -653,8 +628,8 @@
 
   <!-- LIFF BANNER -->
   <div class="liff-banner">
-    <p>長い録音（5分以上）や、事前に録音したファイルを送りたい場合は<br><strong>LIFF録音方法</strong>をご利用ください。</p>
-    <a href="liff.html">🎙️ LIFF録音方法を見る →</a>
+    <p>長い録音（5分以上）や、事前に録音したファイルを送りたい場合は<br><strong>録音ファイルで送る方法</strong>をご利用ください。</p>
+    <a href="liff.html">🎙️ 録音ファイルで送る方法を見る →</a>
   </div>
 
 </main>
@@ -667,7 +642,7 @@
   </div>
   <p class="footer-meta">
     バージョン 1.1.0　／　最終更新：2026年4月<br>
-    aidealize.com / liff / nursing / manual
+    dify.aidealize.com / liff / nursing / manual
   </p>
 </footer>
 

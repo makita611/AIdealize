@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>訪問看護記録 送信マニュアル｜LIFF録音方法</title>
+  <title>訪問看護記録 送信マニュアル｜録音ファイルで送る</title>
   <style>
     /* ===== RESET & BASE ===== */
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -433,6 +433,9 @@
       .when-to-use, .flow-overview { margin-top: 18px; margin-bottom: 0; }
       .hero h2 { font-size: 1.75rem; }
     }
+    .img-wrap img { width: 100%; max-width: 390px; height: auto; margin: 0 auto; display: block; border-radius: 10px; }
+    .tip { display: block !important; }
+  .img-wrap::after { top: 8px; bottom: auto; }
   </style>
 </head>
 <body>
@@ -452,13 +455,13 @@
   </a>
   <a href="liff.html" class="active">
     <span class="sw-icon">🎙️</span>
-    LIFF録音で送る
+    録音ファイルで送る
   </a>
 </nav>
 
 <!-- HERO -->
 <section class="hero">
-  <h2>LIFF画面で録音して<br>そのまま送信する</h2>
+  <h2>録音ファイルを選んで<br>送信する</h2>
   <p>長い録音や、ボイスメモで事前に収録したファイルを送りたいときに使う方法です。</p>
   <span class="hero-badge">📋 印刷してお手元に置いてご利用ください</span>
 </section>
@@ -479,12 +482,12 @@
   <div class="flow-row">
     <a class="flow-item" href="#step1">
       <div class="flow-num">1</div>
-      <div class="flow-label">LIFF画面を<br>開く</div>
+      <div class="flow-label">送信画面を<br>開く</div>
     </a>
     <div class="flow-arrow">›</div>
     <a class="flow-item" href="#step2">
       <div class="flow-num">2</div>
-      <div class="flow-label">録音または<br>ファイル選択</div>
+      <div class="flow-label">ファイルを<br>選ぶ</div>
     </a>
     <div class="flow-arrow">›</div>
     <a class="flow-item" href="#step3">
@@ -505,38 +508,31 @@
   <section id="step1" class="step-card">
     <div class="step-header">
       <div class="step-num-box"><span class="lbl">STEP</span><span class="num">1</span></div>
-      <div class="step-title"><div class="icon">📱</div><h2>LIFF画面を開く</h2></div>
+      <div class="step-title"><div class="icon">📱</div><h2>送信画面を開く</h2></div>
     </div>
 
-    <div class="img-wrap no-img" onclick="openLightbox(this)">
-      <div class="img-placeholder">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-          <rect x="3" y="3" width="18" height="18" rx="3"/>
-          <path d="M3 9h18M9 21V9"/>
-        </svg>
-        <p>リッチメニュー「記録を送る」の<br>スクリーンショット</p>
-        <!-- 画像挿入時: <img src="img/liff-step1.png" alt="リッチメニュー"> -->
-      </div>
+    <div class="img-wrap" onclick="openLightbox(this)">
+      <img src="img/liff-step1.png" alt="メニューのSOAPを作る">
     </div>
-    <p class="img-caption">▲ ここに画像を挿入してください</p>
+    <p class="img-caption">▲ 画面イメージ</p>
 
     <div class="step-body">
       <ul class="step-actions">
         <li>
           <span class="a-num">1</span>
-          <span class="a-text"><strong>LINE</strong> を開き、<strong>はなまる看護</strong>のトーク画面に移動します</span>
+          <span class="a-text"><strong>LINE</strong> を開き、<strong>看護記録自動作成チャットbot（AID）</strong>のトーク画面に移動します</span>
         </li>
         <li>
           <span class="a-num">2</span>
-          <span class="a-text">画面下部の<strong>リッチメニュー</strong>（ボタンが並んだエリア）から <strong>「記録を送る」</strong> をタップします<span class="img-ref">📷 上の画像</span></span>
+          <span class="a-text">画面下部の<strong>リッチメニュー</strong>（ボタンが並んだエリア）から <strong>「SOAPを作る」</strong> をタップします<span class="img-ref">📷 上の画像</span></span>
         </li>
         <li>
           <span class="a-num">3</span>
-          <span class="a-text">LIFF画面（録音・送信用の専用画面）が開いたことを確認します</span>
+          <span class="a-text">「看護記録 音声送信」の画面が開いたことを確認します</span>
         </li>
       </ul>
       <div class="tip">
-        💡 リッチメニューが見えない場合は、トーク画面下部の <strong>≡</strong> ボタンをタップすると表示されます。
+        💡 メニューが見えない場合は、トーク画面下部の <strong>「メニュー」</strong>をタップすると表示されます。
       </div>
     </div>
   </section>
@@ -545,66 +541,24 @@
   <section id="step2" class="step-card">
     <div class="step-header">
       <div class="step-num-box"><span class="lbl">STEP</span><span class="num">2</span></div>
-      <div class="step-title"><div class="icon">🎙️</div><h2>録音またはファイルを選ぶ</h2></div>
+      <div class="step-title"><div class="icon">🎙️</div><h2>録音ファイルを選ぶ</h2></div>
     </div>
 
     <!-- 複数画像エリア -->
-    <div class="img-multi">
-      <div>
-        <span class="img-sub-label">① 録音する場合</span>
-        <div class="img-sub-wrap no-img" onclick="openLightbox(this)">
-          <div class="img-sub-placeholder">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-              <path d="M12 2a3 3 0 013 3v6a3 3 0 01-6 0V5a3 3 0 013-3z"/>
-              <path d="M5 10a7 7 0 0014 0M12 19v3"/>
-            </svg>
-            <p>LIFF録音ボタンの<br>スクリーンショット</p>
-            <!-- 画像挿入時: <img src="img/liff-step2a.png" alt="LIFF録音"> -->
-          </div>
-        </div>
-      </div>
-      <div>
-        <span class="img-sub-label">② ファイルを選ぶ場合</span>
-        <div class="img-sub-wrap no-img" onclick="openLightbox(this)">
-          <div class="img-sub-placeholder">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-              <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/>
-              <polyline points="14 2 14 8 20 8"/>
-            </svg>
-            <p>ファイル選択画面の<br>スクリーンショット</p>
-            <!-- 画像挿入時: <img src="img/liff-step2b.png" alt="ファイル選択"> -->
-          </div>
-        </div>
-      </div>
+    <div class="img-wrap" onclick="openLightbox(this)">
+      <img src="img/liff-step2.png" alt="ファイル選択の画面">
     </div>
-    <p class="img-caption">▲ ここに画像を挿入してください（2枚）</p>
+    <p class="img-caption">▲ 実際の送信画面</p>
 
     <div class="step-body">
-      <p style="font-size:0.88rem; font-weight:700; color:var(--liff-dark); margin-bottom:10px;">【A】その場で録音する場合</p>
       <ul class="step-actions">
         <li>
           <span class="a-num">1</span>
-          <span class="a-text">LIFF画面の <strong>「録音開始」</strong> ボタンをタップして録音を始めます<span class="img-ref">📷 上の画像①</span></span>
+          <span class="a-text">先にスマホの録音アプリ（ボイスメモなど）で録音して保存します</span>
         </li>
         <li>
           <span class="a-num">2</span>
-          <span class="a-text">患者さんの状態を話し終えたら <strong>「録音停止」</strong> をタップします</span>
-        </li>
-        <li>
-          <span class="a-num">3</span>
-          <span class="a-text">録音内容の確認再生ができます。問題なければ次へ進みます</span>
-        </li>
-      </ul>
-
-      <p style="font-size:0.88rem; font-weight:700; color:var(--liff-dark); margin: 18px 0 10px;">【B】ボイスメモのファイルを使う場合</p>
-      <ul class="step-actions">
-        <li>
-          <span class="a-num">1</span>
-          <span class="a-text"><strong>「ファイルを選択」</strong> ボタンをタップします<span class="img-ref">📷 上の画像②</span></span>
-        </li>
-        <li>
-          <span class="a-num">2</span>
-          <span class="a-text">ファイルアプリが開いたら、ボイスメモで保存した音声ファイルを選びます</span>
+          <span class="a-text"><strong>「タップしてファイルを選択」</strong> を押し、保存した音声ファイルを選びます<span class="img-ref">📷 上の画像</span></span>
         </li>
         <li>
           <span class="a-num">3</span>
@@ -624,23 +578,16 @@
       <div class="step-title"><div class="icon">📤</div><h2>送信する</h2></div>
     </div>
 
-    <div class="img-wrap no-img" onclick="openLightbox(this)">
-      <div class="img-placeholder">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-          <line x1="22" y1="2" x2="11" y2="13"/>
-          <polygon points="22 2 15 22 11 13 2 9 22 2"/>
-        </svg>
-        <p>「送信する」ボタンの<br>スクリーンショット</p>
-        <!-- 画像挿入時: <img src="img/liff-step3.png" alt="送信ボタン"> -->
-      </div>
+    <div class="img-wrap" onclick="openLightbox(this)">
+      <img src="img/liff-step3.png" alt="送信するボタン">
     </div>
-    <p class="img-caption">▲ ここに画像を挿入してください</p>
+    <p class="img-caption">▲ 実際の送信画面</p>
 
     <div class="step-body">
       <ul class="step-actions">
         <li>
           <span class="a-num">1</span>
-          <span class="a-text">録音またはファイルが正しく表示されていることを確認します</span>
+          <span class="a-text">選んだファイル名が正しいことを確認します</span>
         </li>
         <li>
           <span class="a-num">2</span>
@@ -648,11 +595,11 @@
         </li>
         <li>
           <span class="a-num">3</span>
-          <span class="a-text"><strong>「送信しました」</strong> と表示されれば完了です。LINEのトーク画面に戻ります</span>
+          <span class="a-text"><strong>「送信完了！」</strong> と表示されれば完了です。LINEのトーク画面に戻ります</span>
         </li>
       </ul>
       <div class="tip">
-        📶 送信中は画面を閉じないでください。「送信しました」の表示が出るまで待ちましょう。
+        📶 送信中は画面を閉じないでください。「送信完了！」の表示が出るまで待ちましょう。
       </div>
     </div>
   </section>
@@ -664,17 +611,10 @@
       <div class="step-title"><div class="icon">✅</div><h2>内容を確認・修正する</h2></div>
     </div>
 
-    <div class="img-wrap no-img" onclick="openLightbox(this)">
-      <div class="img-placeholder">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-          <path d="M9 11l3 3L22 4"/>
-          <path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/>
-        </svg>
-        <p>LINEに届いたSOAPノートの<br>スクリーンショット</p>
-        <!-- 画像挿入時: <img src="img/liff-step4.png" alt="SOAPノート確認"> -->
-      </div>
+    <div class="img-wrap" onclick="openLightbox(this)">
+      <img src="img/step4.png" alt="届いたSOAPノート">
     </div>
-    <p class="img-caption">▲ ここに画像を挿入してください</p>
+    <p class="img-caption">▲ 画面イメージ</p>
 
     <div class="step-body">
       <ul class="step-actions">
@@ -726,7 +666,7 @@
       <li>
         <span class="wb">🔁</span>
         <span><strong>送信ボタンを何度も押さないでください。</strong><br>
-        「送信しました」が表示されるまで待ちましょう。二重送信に注意してください。</span>
+        「送信完了！」が表示されるまで待ちましょう。二重送信に注意してください。</span>
       </li>
       <li>
         <span class="wb">📶</span>
@@ -752,7 +692,7 @@
   </div>
   <p class="footer-meta">
     バージョン 1.1.0　／　最終更新：2026年4月<br>
-    aidealize.com / liff / nursing / manual
+    dify.aidealize.com / liff / nursing / manual
   </p>
 </footer>
 
