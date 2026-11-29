@@ -69,24 +69,7 @@ foreach ($events as $event) {
     // 'file'  : スマホの録音アプリ等で録った音声ファイルを添付（最大1GB）
     if (!in_array($msgType, ['audio', 'file'])) {
 
-        // テキスト・画像・動画は基本スルー（毎回の催促はうるさいので出さない）。
-        // 「使い方」等のヘルプ系ワードを送った時だけ案内を返す。
-        if ($msgType === 'text') {
-            $text = trim($msg['text'] ?? '');
-            // 会話中の「〜ですか？」等で誤爆しないよう、短いコマンド形式の完全一致のみ反応
-            $helpWords = ['使い方', 'つかいかた', 'ヘルプ', 'へるぷ', 'help', '説明'];
-            $norm = mb_strtolower(preg_replace('/[\s　?？!！。]+/u', '', $text));
-            $isHelp = in_array($norm, $helpWords, true);
-            if ($isHelp) {
-                sendLinePush($userId,
-                    "🎤 音声ファイルを送ってください\n\n" .
-                    "スマホの録音アプリで録音した音声ファイル（m4a / mp3 / wav）を\n" .
-                    "このトークに添付して送信してください。\n\n" .
-                    "AIが自動でSOAPノートを作成してお返しします。"
-                );
-            }
-        }
-        // それ以外（通常のテキスト会話・画像・動画）は黙ってスルー
+        // テキスト・画像・動画には何も返さない（案内の自動返信は廃止）
         continue;
     }
 
